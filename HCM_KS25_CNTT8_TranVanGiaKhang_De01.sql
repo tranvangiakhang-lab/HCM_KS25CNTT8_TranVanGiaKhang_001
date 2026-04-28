@@ -23,7 +23,7 @@ CREATE TABLE  salemanagement_order (
 );
 
 ALTER TABLE salemanagement_order
-	add order_note TEXT (255)
-
-ALTER Product
-	RENAME pro_company(Nha San xuat)
+	add order_note TEXT (255);
+    
+ALTER TABLE pro_company
+	RENAME nha_san_xuat;
